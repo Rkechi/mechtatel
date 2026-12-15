@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MechTatel — Website Under Construction",
+  title: "Mechtatel — Website Under Construction",
   description:
-    "MechTatel — Strengthening Business through service. Website under construction.",
+    "Mechtatel — Strengthening Business through service. Website under construction.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
